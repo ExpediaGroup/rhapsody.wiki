@@ -1,4 +1,4 @@
-Rhapsody is Reactive Streams framework with support for at-least-once processing. Much of what Rhapsody is about is documented in the [README](../README.md).
+Rhapsody is a Reactive Streams framework with support for at-least-once processing. Much of what Rhapsody is about is documented in the [README](../README.md).
 
 ## TL;DR
 
